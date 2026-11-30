@@ -13,6 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Label the `kyverno.io/v2` PolicyException with `policy.giantswarm.io/migrated-to-cel: "true"`, to mark it as migrated to CEL.
 - Add `kyvernoPolicyExceptions.enabled` to turn off both PolicyExceptions.
 
+### Changed
+
+- Replace the allow-all network policy with a CiliumNetworkPolicy that only allows the kube-apiserver and metrics scraping from alloy, with a plain NetworkPolicy fallback.
+
 ## [0.5.2] - 2025-10-23
 
 ### Changed
