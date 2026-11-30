@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Replace the allow-all network policy with a CiliumNetworkPolicy that only allows the kube-apiserver and metrics scraping from alloy, with a plain NetworkPolicy fallback.
+
 ## [0.5.2] - 2025-10-23
 
 ### Changed
