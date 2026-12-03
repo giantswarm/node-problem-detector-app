@@ -120,3 +120,11 @@ node-problem-detector:
   - name: host
     mountPath: /host
     readOnly: true
+
+ciliumNetworkPolicy:
+  # -- Render a CiliumNetworkPolicy. When false, a plain NetworkPolicy is rendered instead.
+  enabled: true
+  # -- Replaces the default CiliumNetworkPolicy egress rules when set.
+  egress: []
+  # -- Replaces the default CiliumNetworkPolicy ingress rules when set.
+  ingress: []
