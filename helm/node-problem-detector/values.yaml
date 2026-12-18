@@ -126,3 +126,11 @@ kyvernoPolicyExceptions:
   legacy:
     # Renders the kyverno.io/v2 PolicyException, which applies to ClusterPolicies only. Will be used as a global switch in a future release.
     enabled: true
+
+ciliumNetworkPolicy:
+  # -- Render a CiliumNetworkPolicy. When false, a plain NetworkPolicy is rendered instead.
+  enabled: true
+  # -- Replaces the default CiliumNetworkPolicy egress rules when set.
+  egress: []
+  # -- Replaces the default CiliumNetworkPolicy ingress rules when set.
+  ingress: []
